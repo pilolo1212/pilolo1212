@@ -1,6 +1,5 @@
 <h1 align="center">Ilyas OUSSAFI</h1>
 <p align="center"><strong>Cybersecurity engineering student · ENSA Tanger</strong></p>
-<p align="center"><sub>SECURITY MONITORING &nbsp;·&nbsp; THREAT INTELLIGENCE &nbsp;·&nbsp; BLUE TEAM LABS</sub></p>
 
 ---
 

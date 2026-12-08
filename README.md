@@ -1,6 +1,6 @@
 <h1 align="center">Ilyas OUSSAFI</h1>
 <p align="center"><strong>Cybersecurity engineering student · ENSA Tanger</strong></p>
-<p align="center"><sub>interested in investigating malware behavior, setting up isolated analysis labs, and studying antivirus evasion to understand where detection can fail.</sub></p>
+<p align="center"><sub>interested in investigating malware behavior and studying antivirus evasion to understand where detection can fail.</sub></p>
 
 ---
 

@@ -20,4 +20,24 @@ My infrastructure coursework includes containerized deployments, HTTPS hardening
 | Infrastructure and automation | Docker, Kubernetes, GitHub Actions, Nginx, Prometheus, Grafana |
 | Scripting and data | Python, Bash, SQL |
 
+## Featured Projects
+
+### [SALIBOT · oussafi.work](https://oussafi.work/)
+
+A WhatsApp bot and web dashboard that automate group management. I worked on the cloud deployment, container monitoring, and a 13-step CI/CD pipeline that includes automated security checks.
+
+**Tech:** Docker, Cloudflare, Axiom, GitHub Actions
+
+### PORTNET · Security Monitoring & Threat Intelligence
+
+Used Wazuh for security monitoring, IRIS for incident response exercises, and OpenCTI and MISP to organize threat intelligence in a Red Team / Blue Team lab.
+
+**Tech:** Wazuh, Snort, Shuffle, IRIS, OpenCTI, MISP
+
+### Digital Forensics · Data Leak Investigation
+
+Examined Android and Windows artifacts in a simulated data leak. I looked for evidence of exfiltration, reconstructed the timeline, and documented my findings.
+
+**Tech:** Autopsy, Android, Windows
+
 [LinkedIn](https://www.linkedin.com/in/ilyas-oussafi-791b58316/)

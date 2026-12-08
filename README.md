@@ -28,13 +28,13 @@ A WhatsApp bot and web dashboard that automate group management. I worked on the
 
 **Tech:** Docker, Cloudflare, Axiom, GitHub Actions
 
-### PORTNET · Security Monitoring & Threat Intelligence
+### Security Monitoring & Threat Intelligence
 
 Used Wazuh for security monitoring, IRIS for incident response exercises, and OpenCTI and MISP to organize threat intelligence in a Red Team / Blue Team lab.
 
 **Tech:** Wazuh, Snort, Shuffle, IRIS, OpenCTI, MISP
 
-### Digital Forensics · Data Leak Investigation
+### Digital Forensics
 
 Examined Android and Windows artifacts in a simulated data leak. I looked for evidence of exfiltration, reconstructed the timeline, and documented my findings.
 

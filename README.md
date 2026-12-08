@@ -4,13 +4,12 @@
 
 ---
 
-I’m interested in reconstructing incidents from logs and digital artifacts. In my internship labs, I worked with **Wazuh** and **Splunk** for security monitoring and **IRIS** for incident response.
+## About me
 
-## Selected projects
+I’m interested in how security incidents are investigated, from the first alert to a timeline backed by evidence. During my internships, I worked with **Wazuh** and **Splunk** for security monitoring and used **IRIS** in an incident response lab.
 
-| Project | What it covers |
-| --- | --- |
-| [AI-assisted alert classification](https://github.com/pilolo1212/AI-Assisted-Alert-Classification-for-Incident-Response) | A Python project exploring how alert classification can support incident triage. |
-| [Kubernetes monitoring lab](https://github.com/pilolo1212/-Kubernetes-Lab---Web-Load-Balancing-HTTPS-Monitoring-and-Alerting) | A Minikube lab with HTTPS ingress, load balancing, and monitoring and alerting with Prometheus, Grafana, and Alertmanager. |
+- **Malware analysis** — studying suspicious software behavior and the traces it leaves on a host.
+- **Digital forensics** — interpreting logs and system artifacts to reconstruct activity.
+- **Incident response** — triaging alerts and documenting findings that guide containment and recovery.
 
 [LinkedIn](https://www.linkedin.com/in/ilyas-oussafi-791b58316/)

@@ -1,12 +1,14 @@
 <h1 align="center">Ilyas OUSSAFI</h1>
 <p align="center"><strong>Cybersecurity engineering student · ENSA Tanger</strong></p>
-<p align="center"><sub>MALWARE ANALYSIS &nbsp;·&nbsp; DIGITAL FORENSICS &nbsp;·&nbsp; INCIDENT RESPONSE</sub></p>
+<p align="center"><sub>SECURITY MONITORING &nbsp;·&nbsp; THREAT INTELLIGENCE &nbsp;·&nbsp; BLUE TEAM LABS</sub></p>
 
 ---
 
 ## About me
 
-I’m a final-year engineering student in cybersecurity and cyber intelligence at ENSA Tanger. I enjoy tracing an alert back to the activity that triggered it, then working out what the evidence supports. That interest led me to digital forensics and incident response. I’m also developing my interest in malware analysis, particularly how suspicious software behaves and what it leaves behind on a system.
+I’m a final-year engineering student in cybersecurity and cyber intelligence at ENSA Tanger. I enjoy tracing an alert back to the activity that triggered it, then working out what the evidence supports. That interest led me to digital forensics and incident response.
+
+I’m also interested in investigating malware behavior, setting up isolated analysis labs, and studying antivirus evasion to understand where detection can fail.
 
 ### Technical toolkit
 
